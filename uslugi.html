@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Услуги — Клиринг</title>
 <meta name="description" content="Счетоводно обслужване, данъци и ДДС, труд и работна заплата, годишно приключване, данъчни консултации и регистрация на дружества.">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-corp.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;1,7..72,500;1,7..72,600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Spectral:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/corp.css">
 <script src="assets/js/gate.js"></script>
 </head>
 <body>
@@ -41,22 +41,18 @@
 
 <div class="topbar">
   <div class="wrap">
-    <ul>
-      <li><svg><use href="#i-phone"/></svg><a href="tel:+35924001234">+359 2 400 12 34</a></li>
-      <li><svg><use href="#i-mail"/></svg><a href="mailto:office@kliring.bg">office@kliring.bg</a></li>
-    </ul>
-    <ul>
-      <li><svg><use href="#i-clock"/></svg>Понеделник – петък, 9:00 – 18:00</li>
-      <li><svg><use href="#i-pin"/></svg>София · Пловдив</li>
-    </ul>
+    <span>Понеделник – петък, 9:00 – 18:00 · София и Пловдив</span>
+    <span class="topbar-links"><a href="tel:+35924001234">+359 2 400 12 34</a><a href="mailto:office@kliring.bg">office@kliring.bg</a></span>
   </div>
 </div>
-
 <header class="header">
   <div class="wrap">
-    <a class="logo" href="index.html" aria-label="Клиринг — начало">
-      <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#0f3a40"/><path d="M13 10.500v15" fill="none" stroke="#ffffff" stroke-width="3.200" stroke-linecap="round"/><path d="M23.500 10.500L15.500 18l8 7.500" fill="none" stroke="#dd6145" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Клиринг<small>Счетоводна кантора</small></span>
+    <a class="brand" href="index.html" aria-label="Клиринг — начало">
+      <span class="brand-mark">К</span>
+      <span>
+        <span class="brand-name">КЛИРИНГ</span>
+        <span class="brand-sub">Счетоводна и данъчна кантора</span>
+      </span>
     </a>
     <nav class="nav" aria-label="Основна навигация">
       <a href="index.html">Начало</a>
@@ -66,7 +62,7 @@
       <a href="kontakti.html">Контакти</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-dark btn-sm" href="kontakti.html">Заявете консултация</a>
+      <a class="btn btn-wine btn-sm" href="kontakti.html">Свържете се с нас <svg><use href="#i-arrow"/></svg></a>
       <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span></button>
     </div>
   </div>
@@ -75,26 +71,30 @@
 <main>
 
 <section class="page-hero">
+  <div class="hero-bg"><img src="assets/img/v3-office.jpg" alt=""></div>
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Начало</a> / <span>Услуги</span></div>
-    <span class="eyebrow">Услуги</span>
-    <h1 class="h1" style="margin-top:18px">Пълен обхват на счетоводната и <span class="mark">данъчната</span> работа.</h1>
+    <span class="label">Услуги</span>
+    <h1 class="h1">Пълен обхват на счетоводната и <em>данъчната</em> работа.</h1>
     <p class="lead">Поемаме цялата отчетност на дружеството или отделна част от нея — според нуждите ви. Всяка услуга се изпълнява от специалист в съответната област и се проверява от ръководител на екип.</p>
-    <div class="chips">
-      <a class="chip" href="#schetovodstvo">Счетоводно обслужване</a>
-      <a class="chip" href="#danaci">Данъци и ДДС</a>
-      <a class="chip" href="#trz">Труд и работна заплата</a>
-      <a class="chip" href="#prikliuchvane">Годишно приключване</a>
-      <a class="chip" href="#konsultacii">Данъчни консултации</a>
-      <a class="chip" href="#registracia">Регистрация и промени</a>
-    </div>
   </div>
 </section>
+
+<nav class="jump" aria-label="Услуги">
+  <div class="wrap">
+    <a href="#schetovodstvo"><i>01</i>Счетоводно обслужване</a>
+    <a href="#danaci"><i>02</i>Данъци и ДДС</a>
+    <a href="#trz"><i>03</i>Труд и работна заплата</a>
+    <a href="#prikliuchvane"><i>04</i>Годишно приключване</a>
+    <a href="#konsultacii"><i>05</i>Данъчни консултации</a>
+    <a href="#registracia"><i>06</i>Регистрация и промени</a>
+  </div>
+</nav>
 
 <section class="section">
   <div class="wrap">
 
-    <article class="svc" id="schetovodstvo">
+    <article class="svc reveal" id="schetovodstvo">
       <div class="svc-side">
         <span class="svc-no">01</span>
         <h2 class="h2">Счетоводно обслужване</h2>
@@ -102,20 +102,19 @@
       </div>
       <div class="svc-body">
         <p>Текущото счетоводство е основата на всяко управленско решение. Водим го така, че в края на всеки месец да разполагате с проверени данни за приходите, разходите и разчетите на дружеството.</p>
-        <h4>Какво включва</h4>
-        <ul class="check-list">
-          <li><svg><use href="#i-check-circle"/></svg>Обработка на първични документи</li>
-          <li><svg><use href="#i-check-circle"/></svg>Банкови и касови операции</li>
-          <li><svg><use href="#i-check-circle"/></svg>Разчети с клиенти и доставчици</li>
-          <li><svg><use href="#i-check-circle"/></svg>Дълготрайни активи и амортизации</li>
-          <li><svg><use href="#i-check-circle"/></svg>Материални запаси и себестойност</li>
-          <li><svg><use href="#i-check-circle"/></svg>Месечен отчет за управлението</li>
+        <ul class="ticks two">
+          <li><svg><use href="#i-check"/></svg>Обработка на първични документи</li>
+          <li><svg><use href="#i-check"/></svg>Банкови и касови операции</li>
+          <li><svg><use href="#i-check"/></svg>Разчети с клиенти и доставчици</li>
+          <li><svg><use href="#i-check"/></svg>Дълготрайни активи и амортизации</li>
+          <li><svg><use href="#i-check"/></svg>Материални запаси и себестойност</li>
+          <li><svg><use href="#i-check"/></svg>Месечен отчет за управлението</li>
         </ul>
-        <div class="svc-fit"><svg><use href="#i-user"/></svg><span><b>Подходящо за:</b> търговски дружества, еднолични търговци и свободни професии, които искат редовна и проверена отчетност без собствен счетоводен отдел.</span></div>
+        <p class="svc-fit"><b>Подходящо за:</b> търговски дружества, еднолични търговци и свободни професии, които искат редовна и проверена отчетност без собствен счетоводен отдел.</p>
       </div>
     </article>
 
-    <article class="svc" id="danaci">
+    <article class="svc reveal" id="danaci">
       <div class="svc-side">
         <span class="svc-no">02</span>
         <h2 class="h2">Данъци и ДДС</h2>
@@ -123,20 +122,19 @@
       </div>
       <div class="svc-body">
         <p>Изготвяме и подаваме всички данъчни декларации в срок и следим за промените в законодателството, които засягат дейността ви. Представляваме дружеството пред приходната администрация.</p>
-        <h4>Какво включва</h4>
-        <ul class="check-list">
-          <li><svg><use href="#i-check-circle"/></svg>Справка-декларация и дневници по ЗДДС</li>
-          <li><svg><use href="#i-check-circle"/></svg>VIES декларации и Интрастат</li>
-          <li><svg><use href="#i-check-circle"/></svg>Режим OSS за продажби в ЕС</li>
-          <li><svg><use href="#i-check-circle"/></svg>Корпоративен данък и авансови вноски</li>
-          <li><svg><use href="#i-check-circle"/></svg>Данък при източника и данък върху разходите</li>
-          <li><svg><use href="#i-check-circle"/></svg>Кореспонденция и представителство пред НАП</li>
+        <ul class="ticks two">
+          <li><svg><use href="#i-check"/></svg>Справка-декларация и дневници по ЗДДС</li>
+          <li><svg><use href="#i-check"/></svg>VIES декларации и Интрастат</li>
+          <li><svg><use href="#i-check"/></svg>Режим OSS за продажби в ЕС</li>
+          <li><svg><use href="#i-check"/></svg>Корпоративен данък и авансови вноски</li>
+          <li><svg><use href="#i-check"/></svg>Данък при източника и данък върху разходите</li>
+          <li><svg><use href="#i-check"/></svg>Кореспонденция и представителство пред НАП</li>
         </ul>
-        <div class="svc-fit"><svg><use href="#i-user"/></svg><span><b>Подходящо за:</b> дружества, регистрирани по ЗДДС, с вътреобщностни сделки, внос, износ или продажби към крайни клиенти в други държави членки.</span></div>
+        <p class="svc-fit"><b>Подходящо за:</b> дружества, регистрирани по ЗДДС, с вътреобщностни сделки, внос, износ или продажби към крайни клиенти в други държави членки.</p>
       </div>
     </article>
 
-    <article class="svc" id="trz">
+    <article class="svc reveal" id="trz">
       <div class="svc-side">
         <span class="svc-no">03</span>
         <h2 class="h2">Труд и работна заплата</h2>
@@ -144,20 +142,19 @@
       </div>
       <div class="svc-body">
         <p>Поемаме пълното администриране на персонала — от назначаването до прекратяването на правоотношението. Работим при строга поверителност на данните за възнагражденията.</p>
-        <h4>Какво включва</h4>
-        <ul class="check-list">
-          <li><svg><use href="#i-check-circle"/></svg>Трудови договори и допълнителни споразумения</li>
-          <li><svg><use href="#i-check-circle"/></svg>Уведомления по чл. 62 от Кодекса на труда</li>
-          <li><svg><use href="#i-check-circle"/></svg>Месечни ведомости и фишове</li>
-          <li><svg><use href="#i-check-circle"/></svg>Декларации образец 1 и 6</li>
-          <li><svg><use href="#i-check-circle"/></svg>Болнични, отпуски и обезщетения</li>
-          <li><svg><use href="#i-check-circle"/></svg>Граждански договори и договори за управление</li>
+        <ul class="ticks two">
+          <li><svg><use href="#i-check"/></svg>Трудови договори и допълнителни споразумения</li>
+          <li><svg><use href="#i-check"/></svg>Уведомления по чл. 62 от Кодекса на труда</li>
+          <li><svg><use href="#i-check"/></svg>Месечни ведомости и фишове</li>
+          <li><svg><use href="#i-check"/></svg>Декларации образец 1 и 6</li>
+          <li><svg><use href="#i-check"/></svg>Болнични, отпуски и обезщетения</li>
+          <li><svg><use href="#i-check"/></svg>Граждански договори и договори за управление</li>
         </ul>
-        <div class="svc-fit"><svg><use href="#i-user"/></svg><span><b>Подходящо за:</b> работодатели с персонал на трудов договор, сезонна заетост, сумирано изчисляване на работното време или командировани служители.</span></div>
+        <p class="svc-fit"><b>Подходящо за:</b> работодатели с персонал на трудов договор, сезонна заетост, сумирано изчисляване на работното време или командировани служители.</p>
       </div>
     </article>
 
-    <article class="svc" id="prikliuchvane">
+    <article class="svc reveal" id="prikliuchvane">
       <div class="svc-side">
         <span class="svc-no">04</span>
         <h2 class="h2">Годишно приключване</h2>
@@ -165,20 +162,19 @@
       </div>
       <div class="svc-body">
         <p>Годишното приключване обобщава работата през цялата година. Подготвяме го по предварителен график, за да има време за преглед на резултата и за обмисляне на данъчните решения преди крайните срокове.</p>
-        <h4>Какво включва</h4>
-        <ul class="check-list">
-          <li><svg><use href="#i-check-circle"/></svg>Инвентаризация и приключвателни операции</li>
-          <li><svg><use href="#i-check-circle"/></svg>Годишен финансов отчет</li>
-          <li><svg><use href="#i-check-circle"/></svg>Годишна данъчна декларация</li>
-          <li><svg><use href="#i-check-circle"/></svg>Годишен отчет за дейността към НСИ</li>
-          <li><svg><use href="#i-check-circle"/></svg>Публикуване в Търговския регистър</li>
-          <li><svg><use href="#i-check-circle"/></svg>Съдействие при независим финансов одит</li>
+        <ul class="ticks two">
+          <li><svg><use href="#i-check"/></svg>Инвентаризация и приключвателни операции</li>
+          <li><svg><use href="#i-check"/></svg>Годишен финансов отчет</li>
+          <li><svg><use href="#i-check"/></svg>Годишна данъчна декларация</li>
+          <li><svg><use href="#i-check"/></svg>Годишен отчет за дейността към НСИ</li>
+          <li><svg><use href="#i-check"/></svg>Публикуване в Търговския регистър</li>
+          <li><svg><use href="#i-check"/></svg>Съдействие при независим финансов одит</li>
         </ul>
-        <div class="svc-fit"><svg><use href="#i-user"/></svg><span><b>Подходящо за:</b> всички дружества, включително такива без дейност, които подават декларация за неактивност.</span></div>
+        <p class="svc-fit"><b>Подходящо за:</b> всички дружества, включително такива без дейност, които подават декларация за неактивност.</p>
       </div>
     </article>
 
-    <article class="svc" id="konsultacii">
+    <article class="svc reveal" id="konsultacii">
       <div class="svc-side">
         <span class="svc-no">05</span>
         <h2 class="h2">Данъчни консултации</h2>
@@ -186,20 +182,19 @@
       </div>
       <div class="svc-body">
         <p>Когато предстои нова сделка, инвестиция или преструктуриране, данъчните последици трябва да бъдат ясни предварително. Изготвяме мотивирани становища, на които управлението може да се позове.</p>
-        <h4>Какво включва</h4>
-        <ul class="check-list">
-          <li><svg><use href="#i-check-circle"/></svg>Писмени становища по конкретни казуси</li>
-          <li><svg><use href="#i-check-circle"/></svg>Данъчно третиране на сделки и договори</li>
-          <li><svg><use href="#i-check-circle"/></svg>Спогодби за избягване на двойното данъчно облагане</li>
-          <li><svg><use href="#i-check-circle"/></svg>Разпределяне на дивиденти и облагане на съдружници</li>
-          <li><svg><use href="#i-check-circle"/></svg>Съдействие при проверки и ревизии</li>
-          <li><svg><use href="#i-check-circle"/></svg>Преглед на отчетността преди сделка</li>
+        <ul class="ticks two">
+          <li><svg><use href="#i-check"/></svg>Писмени становища по конкретни казуси</li>
+          <li><svg><use href="#i-check"/></svg>Данъчно третиране на сделки и договори</li>
+          <li><svg><use href="#i-check"/></svg>Спогодби за избягване на двойното данъчно облагане</li>
+          <li><svg><use href="#i-check"/></svg>Разпределяне на дивиденти и облагане на съдружници</li>
+          <li><svg><use href="#i-check"/></svg>Съдействие при проверки и ревизии</li>
+          <li><svg><use href="#i-check"/></svg>Преглед на отчетността преди сделка</li>
         </ul>
-        <div class="svc-fit"><svg><use href="#i-user"/></svg><span><b>Подходящо за:</b> собственици и управители, на които предстои важно решение, както и за дружества със сделки между свързани лица или с чуждестранни контрагенти.</span></div>
+        <p class="svc-fit"><b>Подходящо за:</b> собственици и управители, на които предстои важно решение, както и за дружества със сделки между свързани лица или с чуждестранни контрагенти.</p>
       </div>
     </article>
 
-    <article class="svc" id="registracia">
+    <article class="svc reveal" id="registracia">
       <div class="svc-side">
         <span class="svc-no">06</span>
         <h2 class="h2">Регистрация и промени на дружества</h2>
@@ -207,49 +202,48 @@
       </div>
       <div class="svc-body">
         <p>Подготвяме документите и извършваме вписванията вместо вас. При ново дружество организираме отчетността от първия ден, така че дейността да започне подредено.</p>
-        <h4>Какво включва</h4>
-        <ul class="check-list">
-          <li><svg><use href="#i-check-circle"/></svg>Учредяване на ЕООД, ООД и ЕТ</li>
-          <li><svg><use href="#i-check-circle"/></svg>Вписване на промени в Търговския регистър</li>
-          <li><svg><use href="#i-check-circle"/></svg>Регистрация по ЗДДС — задължителна и по избор</li>
-          <li><svg><use href="#i-check-circle"/></svg>Регистрация като работодател и осигурител</li>
-          <li><svg><use href="#i-check-circle"/></svg>Счетоводна политика и сметкоплан</li>
-          <li><svg><use href="#i-check-circle"/></svg>Прекратяване и ликвидация</li>
+        <ul class="ticks two">
+          <li><svg><use href="#i-check"/></svg>Учредяване на ЕООД, ООД и ЕТ</li>
+          <li><svg><use href="#i-check"/></svg>Вписване на промени в Търговския регистър</li>
+          <li><svg><use href="#i-check"/></svg>Регистрация по ЗДДС — задължителна и по избор</li>
+          <li><svg><use href="#i-check"/></svg>Регистрация като работодател и осигурител</li>
+          <li><svg><use href="#i-check"/></svg>Счетоводна политика и сметкоплан</li>
+          <li><svg><use href="#i-check"/></svg>Прекратяване и ликвидация</li>
         </ul>
-        <div class="svc-fit"><svg><use href="#i-user"/></svg><span><b>Подходящо за:</b> стартиращи предприемачи и действащи дружества, на които предстои промяна на управител, съдружници, седалище или капитал.</span></div>
+        <p class="svc-fit"><b>Подходящо за:</b> стартиращи предприемачи и действащи дружества, на които предстои промяна на управител, съдружници, седалище или капитал.</p>
       </div>
     </article>
 
   </div>
 </section>
 
-<section class="section section-cream">
+<section class="section section-stone">
   <div class="wrap">
-    <div class="section-head center reveal">
-      <span class="eyebrow">Начало на работата</span>
-      <h2 class="h2">Как започва един ангажимент.</h2>
+    <div class="top reveal">
+      <div>
+        <span class="label">Начало на работата</span>
+        <h2 class="h2">Как започва един <em>ангажимент</em>.</h2>
+      </div>
       <p class="lead">Поемането на отчетността следва установен ред, за да няма прекъсване в сроковете и пропуски в документите.</p>
     </div>
-    <div class="steps reveal">
-      <div class="step"><h3>Първа среща</h3><p>Запознаваме се с дейността, обема на документите и очакванията ви — в офиса или онлайн.</p></div>
-      <div class="step"><h3>Писмено предложение</h3><p>Получавате ясен обхват на услугите, отговорен счетоводител и месечна цена.</p></div>
-      <div class="step"><h3>Приемане на отчетността</h3><p>Поемаме архива и данните от предходния счетоводител с приемо-предавателен протокол.</p></div>
-      <div class="step"><h3>Текуща работа</h3><p>Работим по съгласуван календар на документите, отчетите и данъчните срокове.</p></div>
+    <div class="cols reveal">
+      <div class="col"><i>01</i><h3>Първа среща</h3><p>Запознаваме се с дейността, обема на документите и очакванията ви — в офиса или онлайн.</p></div>
+      <div class="col"><i>02</i><h3>Писмено предложение</h3><p>Получавате ясен обхват на услугите, отговорен счетоводител и месечна цена.</p></div>
+      <div class="col"><i>03</i><h3>Приемане на отчетността</h3><p>Поемаме архива и данните от предходния счетоводител с приемо-предавателен протокол.</p></div>
+      <div class="col"><i>04</i><h3>Текуща работа</h3><p>Работим по съгласуван календар на документите, отчетите и данъчните срокове.</p></div>
     </div>
   </div>
 </section>
 
-<section class="section">
+<section class="cta">
   <div class="wrap">
-    <div class="cta-band reveal">
-      <div>
-        <h2 class="h2">Поискайте индивидуално предложение.</h2>
-        <p>Опишете дейността на дружеството и ще изготвим предложение с обхват, срокове и цена.</p>
-      </div>
-      <div class="cta-actions">
-        <a class="btn btn-primary" href="kontakti.html">Заявете консултация <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-light" href="tel:+35924001234">+359 2 400 12 34</a>
-      </div>
+    <div class="reveal">
+      <h2 class="h2">Поискайте индивидуално предложение.</h2>
+      <p>Опишете дейността на дружеството и ще изготвим предложение с обхват, срокове и цена.</p>
+    </div>
+    <div class="cta-actions reveal">
+      <a class="btn btn-white" href="kontakti.html">Заявете консултация <svg><use href="#i-arrow"/></svg></a>
+      <a class="btn btn-ghost" href="tel:+35924001234">+359 2 400 12 34</a>
     </div>
   </div>
 </section>
@@ -258,22 +252,16 @@
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="footer-main">
       <div>
-        <a class="logo" href="index.html">
-          <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#17525a"/><path d="M13 10.500v15" fill="none" stroke="#ffffff" stroke-width="3.200" stroke-linecap="round"/><path d="M23.500 10.500L15.500 18l8 7.500" fill="none" stroke="#dd6145" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Клиринг<small>Счетоводна кантора</small></span>
-        </a>
-        <p class="footer-about">Счетоводно обслужване, данъци и работна заплата за дружества, които държат на точната отчетност.</p>
-      </div>
-      <div>
-        <h4>Кантората</h4>
-        <ul>
-          <li><a href="uslugi.html">Услуги</a></li>
-          <li><a href="specializacii.html">Специализации</a></li>
-          <li><a href="ekip.html">Екип</a></li>
-          <li><a href="kontakti.html">Контакти</a></li>
-        </ul>
+        <a class="brand" href="index.html" aria-label="Клиринг — начало">
+      <span class="brand-mark">К</span>
+      <span>
+        <span class="brand-name">КЛИРИНГ</span>
+        <span class="brand-sub">Счетоводна и данъчна кантора</span>
+      </span>
+    </a>
+        <p class="footer-about">Счетоводна и данъчна кантора за дружества, които държат на точната отчетност и спазените срокове.</p>
       </div>
       <div>
         <h4>Услуги</h4>
@@ -282,13 +270,22 @@
           <li><a href="uslugi.html#danaci">Данъци и ДДС</a></li>
           <li><a href="uslugi.html#trz">Труд и работна заплата</a></li>
           <li><a href="uslugi.html#prikliuchvane">Годишно приключване</a></li>
+          <li><a href="uslugi.html#konsultacii">Данъчни консултации</a></li>
         </ul>
       </div>
       <div>
-        <h4>Контакти</h4>
+        <h4>Кантората</h4>
         <ul>
-          <li>бул. „Витоша“ 89, ет. 4, София</li>
-          <li>ул. „Иван Вазов“ 24, ет. 2, Пловдив</li>
+          <li><a href="specializacii.html">Специализации</a></li>
+          <li><a href="ekip.html">Екип</a></li>
+          <li><a href="kontakti.html">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Офиси</h4>
+        <ul>
+          <li>бул. „Витоша“ 89, ет. 4, 1463 София</li>
+          <li>ул. „Иван Вазов“ 24, ет. 2, 4000 Пловдив</li>
           <li><a href="tel:+35924001234">+359 2 400 12 34</a></li>
           <li><a href="mailto:office@kliring.bg">office@kliring.bg</a></li>
         </ul>

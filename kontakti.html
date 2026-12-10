@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Контакти — Клиринг</title>
 <meta name="description" content="Свържете се с кантора „Клиринг“ — офиси в София и Пловдив, телефони, имейл и форма за запитване.">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-corp.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;1,7..72,500;1,7..72,600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Spectral:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/corp.css">
 <script src="assets/js/gate.js"></script>
 </head>
 <body>
@@ -41,22 +41,18 @@
 
 <div class="topbar">
   <div class="wrap">
-    <ul>
-      <li><svg><use href="#i-phone"/></svg><a href="tel:+35924001234">+359 2 400 12 34</a></li>
-      <li><svg><use href="#i-mail"/></svg><a href="mailto:office@kliring.bg">office@kliring.bg</a></li>
-    </ul>
-    <ul>
-      <li><svg><use href="#i-clock"/></svg>Понеделник – петък, 9:00 – 18:00</li>
-      <li><svg><use href="#i-pin"/></svg>София · Пловдив</li>
-    </ul>
+    <span>Понеделник – петък, 9:00 – 18:00 · София и Пловдив</span>
+    <span class="topbar-links"><a href="tel:+35924001234">+359 2 400 12 34</a><a href="mailto:office@kliring.bg">office@kliring.bg</a></span>
   </div>
 </div>
-
 <header class="header">
   <div class="wrap">
-    <a class="logo" href="index.html" aria-label="Клиринг — начало">
-      <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#0f3a40"/><path d="M13 10.500v15" fill="none" stroke="#ffffff" stroke-width="3.200" stroke-linecap="round"/><path d="M23.500 10.500L15.500 18l8 7.500" fill="none" stroke="#dd6145" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Клиринг<small>Счетоводна кантора</small></span>
+    <a class="brand" href="index.html" aria-label="Клиринг — начало">
+      <span class="brand-mark">К</span>
+      <span>
+        <span class="brand-name">КЛИРИНГ</span>
+        <span class="brand-sub">Счетоводна и данъчна кантора</span>
+      </span>
     </a>
     <nav class="nav" aria-label="Основна навигация">
       <a href="index.html">Начало</a>
@@ -66,7 +62,7 @@
       <a href="kontakti.html" class="is-active">Контакти</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-dark btn-sm" href="kontakti.html">Заявете консултация</a>
+      <a class="btn btn-wine btn-sm" href="kontakti.html">Свържете се с нас <svg><use href="#i-arrow"/></svg></a>
       <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span></button>
     </div>
   </div>
@@ -75,28 +71,24 @@
 <main>
 
 <section class="page-hero">
+  <div class="hero-bg"><img src="assets/img/v3-desk.jpg" alt=""></div>
   <div class="wrap">
     <div class="crumbs"><a href="index.html">Начало</a> / <span>Контакти</span></div>
-    <span class="eyebrow">Контакти</span>
-    <h1 class="h1" style="margin-top:18px">Свържете се с <span class="mark">нас</span>.</h1>
+    <span class="label">Контакти</span>
+    <h1 class="h1">Свържете се с <em>нас</em>.</h1>
     <p class="lead">Изпратете запитване, обадете се или заповядайте в някой от офисите ни. Ще се свържем с вас, за да уточним подробностите и да изготвим предложение.</p>
-    <div class="chips">
-      <a class="chip" href="tel:+35924001234"><svg><use href="#i-phone"/></svg>+359 2 400 12 34</a>
-      <a class="chip" href="mailto:office@kliring.bg"><svg><use href="#i-mail"/></svg>office@kliring.bg</a>
-      <span class="chip"><svg><use href="#i-clock"/></svg>Понеделник – петък, 9:00 – 18:00</span>
-    </div>
   </div>
 </section>
 
-<section class="section">
+<section class="section section-stone">
   <div class="wrap">
-    <div class="contact">
-      <form class="form reveal" data-contact-form data-to="office@kliring.bg">
-        <h2 class="h3" style="font-size:28px;margin-bottom:6px">Форма за запитване</h2>
-        <p style="margin-bottom:26px;color:var(--mute);font-size:15.500px">Полетата „Име“, „Имейл“ и „Съобщение“ са задължителни.</p>
+    <div class="contact reveal">
+      <form class="form" data-contact-form data-to="office@kliring.bg">
+        <h2 class="form-title">Форма за запитване</h2>
+        <p class="form-sub">Полетата „Име“, „Имейл“ и „Съобщение“ са задължителни.</p>
         <div class="form-grid">
           <div class="field"><label for="f-name">Име и фамилия</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-          <div class="field"><label for="f-company">Фирма</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="f-company">Дружество</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
           <div class="field"><label for="f-email">Имейл</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
           <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
           <div class="field"><label for="f-service">Услуга</label>
@@ -121,12 +113,12 @@
           <label class="consent"><input type="checkbox" required><span>Съгласен съм предоставените данни да бъдат използвани за отговор на запитването ми.</span></label>
         </div>
         <div class="form-foot">
-          <button class="btn btn-primary" type="submit">Изпратете запитване <svg><use href="#i-arrow"/></svg></button>
+          <button class="btn btn-wine" type="submit">Изпратете запитване <svg><use href="#i-arrow"/></svg></button>
           <span class="form-note">Отговаряме в рамките на работния ден.</span>
         </div>
       </form>
 
-      <div class="offices reveal">
+      <div class="offices">
         <div class="office" id="sofia">
           <span class="office-tag">Централен офис</span>
           <h3>София</h3>
@@ -136,9 +128,9 @@
             <li><svg><use href="#i-mail"/></svg><a href="mailto:office@kliring.bg">office@kliring.bg</a></li>
             <li><svg><use href="#i-clock"/></svg>Понеделник – петък, 9:00 – 18:00</li>
           </ul>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%D0%B1%D1%83%D0%BB.+%D0%92%D0%B8%D1%82%D0%BE%D1%88%D0%B0+89+%D0%A1%D0%BE%D1%84%D0%B8%D1%8F" target="_blank" rel="noopener">Вижте на картата <svg><use href="#i-arrow"/></svg></a>
+          <a class="arrow-link" href="https://www.google.com/maps/search/?api=1&query=%D0%B1%D1%83%D0%BB.+%D0%92%D0%B8%D1%82%D0%BE%D1%88%D0%B0+89+%D0%A1%D0%BE%D1%84%D0%B8%D1%8F" target="_blank" rel="noopener">Вижте на картата <svg><use href="#i-arrow"/></svg></a>
         </div>
-        <div class="office is-light" id="plovdiv">
+        <div class="office" id="plovdiv">
           <span class="office-tag">Офис</span>
           <h3>Пловдив</h3>
           <ul>
@@ -147,34 +139,7 @@
             <li><svg><use href="#i-mail"/></svg><a href="mailto:plovdiv@kliring.bg">plovdiv@kliring.bg</a></li>
             <li><svg><use href="#i-clock"/></svg>Понеделник – петък, 9:00 – 17:30</li>
           </ul>
-          <a class="map-link" href="https://www.google.com/maps/search/?api=1&query=%D1%83%D0%BB.+%D0%98%D0%B2%D0%B0%D0%BD+%D0%92%D0%B0%D0%B7%D0%BE%D0%B2+24+%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2" target="_blank" rel="noopener">Вижте на картата <svg><use href="#i-arrow"/></svg></a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section class="section section-cream">
-  <div class="wrap split">
-    <div class="office-photo reveal" style="aspect-ratio:4/3">
-      <img src="assets/img/meeting-room.jpg" alt="Заседателна зала в офиса на „Клиринг“" loading="lazy">
-    </div>
-    <div class="reveal">
-      <span class="eyebrow">Посещение в офиса</span>
-      <h2 class="h2">Срещите се провеждат с предварително уговорен час.</h2>
-      <p class="lead">Така осигуряваме присъствието на специалиста, който е най-подходящ за вашия въпрос, и достатъчно време за разговор.</p>
-      <div class="principles">
-        <div class="principle">
-          <span class="principle-ico"><svg><use href="#i-pin"/></svg></span>
-          <div><h3>София</h3><p>На пет минути пеша от метростанция „НДК“. Платен паркинг в сградата и синя зона в района.</p></div>
-        </div>
-        <div class="principle">
-          <span class="principle-ico"><svg><use href="#i-pin"/></svg></span>
-          <div><h3>Пловдив</h3><p>В централната част на града, в близост до Централна гара. Синя зона по улицата.</p></div>
-        </div>
-        <div class="principle">
-          <span class="principle-ico"><svg><use href="#i-portal"/></svg></span>
-          <div><h3>Онлайн среща</h3><p>За клиенти извън двата града провеждаме срещите чрез видеовръзка в удобно за вас време.</p></div>
+          <a class="arrow-link" href="https://www.google.com/maps/search/?api=1&query=%D1%83%D0%BB.+%D0%98%D0%B2%D0%B0%D0%BD+%D0%92%D0%B0%D0%B7%D0%BE%D0%B2+24+%D0%9F%D0%BB%D0%BE%D0%B2%D0%B4%D0%B8%D0%B2" target="_blank" rel="noopener">Вижте на картата <svg><use href="#i-arrow"/></svg></a>
         </div>
       </div>
     </div>
@@ -182,29 +147,48 @@
 </section>
 
 <section class="section">
-  <div class="wrap">
-    <div class="section-head center reveal">
-      <span class="eyebrow">Въпроси</span>
+  <div class="wrap split">
+    <figure class="split-photo reveal">
+      <img src="assets/img/meeting-room.jpg" alt="Заседателна зала в офиса на „Клиринг“" loading="lazy">
+    </figure>
+    <div class="reveal">
+      <span class="label">Посещение в офиса</span>
+      <h2 class="h2">Срещите се провеждат с <em>предварително</em> уговорен час.</h2>
+      <p class="lead">Така осигуряваме присъствието на специалиста, който е най-подходящ за вашия въпрос, и достатъчно време за разговор.</p>
+      <ul class="visit">
+        <li><b>София</b><span>На пет минути пеша от метростанция „НДК“. Платен паркинг в сградата и синя зона в района.</span></li>
+        <li><b>Пловдив</b><span>В централната част на града, в близост до Централна гара. Синя зона по улицата.</span></li>
+        <li><b>Онлайн среща</b><span>За клиенти извън двата града провеждаме срещите чрез видеовръзка в удобно за вас време.</span></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section section-stone">
+  <div class="wrap duo">
+    <div class="reveal">
+      <span class="label">Въпроси</span>
       <h2 class="h2">Преди да се свържете с нас.</h2>
+      <p class="lead">Отговори на въпросите, които най-често получаваме при първа среща.</p>
     </div>
     <div class="faq reveal">
-      <details open>
+      <details name="faq" open>
         <summary>Как се определя цената на счетоводното обслужване?</summary>
         <p>Цената зависи от обема на документите, броя на служителите, регистрацията по ЗДДС и спецификата на дейността. След първата среща получавате писмено предложение с фиксирана месечна сума.</p>
       </details>
-      <details>
+      <details name="faq">
         <summary>Как се извършва смяната на счетоводна кантора?</summary>
         <p>Поемаме комуникацията с предходния счетоводител и приемаме архива и данните с приемо-предавателен протокол. Преходът се планира така, че да не засегне текущите данъчни срокове.</p>
       </details>
-      <details>
+      <details name="faq">
         <summary>Работите ли с клиенти извън София и Пловдив?</summary>
         <p>Да. Документите се обменят по електронен път, а срещите се провеждат чрез видеовръзка. При необходимост посещаваме клиента на място.</p>
       </details>
-      <details>
+      <details name="faq">
         <summary>Кой ще отговаря за моето дружество?</summary>
         <p>За всеки клиент се определя отговорен счетоводител, който познава дейността, и ръководител на екип, който проверява работата и го замества при отсъствие.</p>
       </details>
-      <details>
+      <details name="faq">
         <summary>Как се предават документите?</summary>
         <p>Чрез мобилно сканиране, по имейл или през клиентския портал. Хартиените оригинали могат да се предават в офиса или по куриер по съгласуван график.</p>
       </details>
@@ -216,22 +200,16 @@
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="footer-main">
       <div>
-        <a class="logo" href="index.html">
-          <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#17525a"/><path d="M13 10.500v15" fill="none" stroke="#ffffff" stroke-width="3.200" stroke-linecap="round"/><path d="M23.500 10.500L15.500 18l8 7.500" fill="none" stroke="#dd6145" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Клиринг<small>Счетоводна кантора</small></span>
-        </a>
-        <p class="footer-about">Счетоводно обслужване, данъци и работна заплата за дружества, които държат на точната отчетност.</p>
-      </div>
-      <div>
-        <h4>Кантората</h4>
-        <ul>
-          <li><a href="uslugi.html">Услуги</a></li>
-          <li><a href="specializacii.html">Специализации</a></li>
-          <li><a href="ekip.html">Екип</a></li>
-          <li><a href="kontakti.html">Контакти</a></li>
-        </ul>
+        <a class="brand" href="index.html" aria-label="Клиринг — начало">
+      <span class="brand-mark">К</span>
+      <span>
+        <span class="brand-name">КЛИРИНГ</span>
+        <span class="brand-sub">Счетоводна и данъчна кантора</span>
+      </span>
+    </a>
+        <p class="footer-about">Счетоводна и данъчна кантора за дружества, които държат на точната отчетност и спазените срокове.</p>
       </div>
       <div>
         <h4>Услуги</h4>
@@ -240,13 +218,22 @@
           <li><a href="uslugi.html#danaci">Данъци и ДДС</a></li>
           <li><a href="uslugi.html#trz">Труд и работна заплата</a></li>
           <li><a href="uslugi.html#prikliuchvane">Годишно приключване</a></li>
+          <li><a href="uslugi.html#konsultacii">Данъчни консултации</a></li>
         </ul>
       </div>
       <div>
-        <h4>Контакти</h4>
+        <h4>Кантората</h4>
         <ul>
-          <li>бул. „Витоша“ 89, ет. 4, София</li>
-          <li>ул. „Иван Вазов“ 24, ет. 2, Пловдив</li>
+          <li><a href="specializacii.html">Специализации</a></li>
+          <li><a href="ekip.html">Екип</a></li>
+          <li><a href="kontakti.html">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Офиси</h4>
+        <ul>
+          <li>бул. „Витоша“ 89, ет. 4, 1463 София</li>
+          <li>ул. „Иван Вазов“ 24, ет. 2, 4000 Пловдив</li>
           <li><a href="tel:+35924001234">+359 2 400 12 34</a></li>
           <li><a href="mailto:office@kliring.bg">office@kliring.bg</a></li>
         </ul>

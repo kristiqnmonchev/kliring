@@ -5,11 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Клиринг — счетоводна кантора</title>
 <meta name="description" content="„Клиринг“ е счетоводна кантора за счетоводно обслужване, данъци, ДДС и работна заплата. Точна отчетност и ясна картина на бизнеса във всеки момент.">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/img/favicon-corp.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,500;0,7..72,600;1,7..72,500;1,7..72,600&family=Onest:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/site.css">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Spectral:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/corp.css">
 <script src="assets/js/gate.js"></script>
 </head>
 <body>
@@ -41,22 +41,18 @@
 
 <div class="topbar">
   <div class="wrap">
-    <ul>
-      <li><svg><use href="#i-phone"/></svg><a href="tel:+35924001234">+359 2 400 12 34</a></li>
-      <li><svg><use href="#i-mail"/></svg><a href="mailto:office@kliring.bg">office@kliring.bg</a></li>
-    </ul>
-    <ul>
-      <li><svg><use href="#i-clock"/></svg>Понеделник – петък, 9:00 – 18:00</li>
-      <li><svg><use href="#i-pin"/></svg>София · Пловдив</li>
-    </ul>
+    <span>Понеделник – петък, 9:00 – 18:00 · София и Пловдив</span>
+    <span class="topbar-links"><a href="tel:+35924001234">+359 2 400 12 34</a><a href="mailto:office@kliring.bg">office@kliring.bg</a></span>
   </div>
 </div>
-
 <header class="header">
   <div class="wrap">
-    <a class="logo" href="index.html" aria-label="Клиринг — начало">
-      <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#0f3a40"/><path d="M13 10.500v15" fill="none" stroke="#ffffff" stroke-width="3.200" stroke-linecap="round"/><path d="M23.500 10.500L15.500 18l8 7.500" fill="none" stroke="#dd6145" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
-      <span>Клиринг<small>Счетоводна кантора</small></span>
+    <a class="brand" href="index.html" aria-label="Клиринг — начало">
+      <span class="brand-mark">К</span>
+      <span>
+        <span class="brand-name">КЛИРИНГ</span>
+        <span class="brand-sub">Счетоводна и данъчна кантора</span>
+      </span>
     </a>
     <nav class="nav" aria-label="Основна навигация">
       <a href="index.html" class="is-active">Начало</a>
@@ -66,7 +62,7 @@
       <a href="kontakti.html">Контакти</a>
     </nav>
     <div class="header-cta">
-      <a class="btn btn-dark btn-sm" href="kontakti.html">Заявете консултация</a>
+      <a class="btn btn-wine btn-sm" href="kontakti.html">Свържете се с нас <svg><use href="#i-arrow"/></svg></a>
       <button class="burger" type="button" aria-label="Меню" aria-expanded="false"><span></span></button>
     </div>
   </div>
@@ -76,222 +72,175 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero">
+  <div class="hero-bg"><img src="assets/img/v3-hero.jpg" alt=""></div>
   <div class="wrap">
-    <div>
-      <span class="eyebrow">Счетоводна кантора · София и Пловдив</span>
-      <h1 class="h1">Чисти сметки.<br><span class="mark">Ясни</span> решения.</h1>
-      <p class="lead">„Клиринг“ съчетава дисциплината на добрата отчетност с достъпно и внимателно отношение към клиента. Поемаме счетоводството, данъците и работната заплата, за да разполагате с точна картина на бизнеса си във всеки момент.</p>
-      <div class="hero-actions">
-        <a class="btn btn-primary" href="#kontakti">Заявете консултация <svg><use href="#i-arrow"/></svg></a>
-        <a class="btn btn-line" href="uslugi.html">Разгледайте услугите</a>
+    <div class="hero-grid">
+      <div>
+        <span class="label">Счетоводна и данъчна кантора</span>
+        <h1 class="h1">Чисти сметки.<br><em>Обосновани</em> решения.</h1>
+        <p class="lead">„Клиринг“ води счетоводството, данъците и работната заплата на дружества, за които точната отчетност е основа на управлението. Работим по ясни правила, с определен отговорен специалист и спазени срокове.</p>
+        <div class="hero-actions">
+          <a class="btn btn-wine" href="#kontakti">Заявете среща <svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="uslugi.html">Нашите услуги</a>
+        </div>
       </div>
-      <ul class="hero-notes">
-        <li><svg><use href="#i-check-circle"/></svg>Отговорен счетоводител за всеки клиент</li>
-        <li><svg><use href="#i-check-circle"/></svg>Застрахована професионална отговорност</li>
-      </ul>
-    </div>
-
-    <div class="hero-visual">
-      <div class="hero-photo">
-        <img src="assets/img/hero.jpg" alt="Екипът на „Клиринг“ по време на работна среща">
-      </div>
-      <div class="since"><span>от<b>2011</b>година</span></div>
-      <div class="status-card" aria-label="Примерен месечен статус">
-        <h4>Месечно приключване</h4>
+      <div class="facts" aria-label="Кантората в цифри">
+        <div class="facts-title"><span>Кантората в цифри</span><span>От 2011</span></div>
         <ul>
-          <li>Първични документи <span class="tick"><svg><use href="#i-check"/></svg>Обработени</span></li>
-          <li>Справка-декларация по ДДС <span class="tick"><svg><use href="#i-check"/></svg>Подадена</span></li>
-          <li>Работни заплати <span class="tick"><svg><use href="#i-check"/></svg>Начислени</span></li>
+          <li><span>Години практика</span><b>14</b></li>
+          <li><span>Обслужвани дружества</span><b>260<small>+</small></b></li>
+          <li><span>Специалисти в екипа</span><b>18</b></li>
+          <li><span>Офиси — София и Пловдив</span><b>2</b></li>
         </ul>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ ЦИФРИ ============ -->
-<section class="figures" aria-label="Кантората в цифри">
-  <div class="wrap">
-    <div class="figure"><b>14</b><span>години практика</span></div>
-    <div class="figure"><b>260<em>+</em></b><span>дружества на абонаментно обслужване</span></div>
-    <div class="figure"><b>18</b><span>счетоводители и консултанти</span></div>
-    <div class="figure"><b>2</b><span>офиса — в София и Пловдив</span></div>
+<!-- ============ УСЛУГИ ============ -->
+<section class="section section-stone" id="uslugi">
+  <div class="wrap index">
+    <div class="index-side reveal">
+      <span class="label"><i>I.</i> Услуги</span>
+      <h2 class="h2">Цялата финансова отчетност — <em>под един покрив</em>.</h2>
+      <p class="lead">Всяка услуга се изпълнява от специалист в съответната област и се проверява от ръководител на екип. Клиентът знае кой отговаря за неговите отчети.</p>
+      <a class="btn btn-ink" href="uslugi.html">Всички услуги <svg><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="rows reveal">
+      <a class="row" href="uslugi.html#schetovodstvo"><span class="row-no">01</span><div><h3 class="h3">Счетоводно обслужване</h3><p>Текущо осчетоводяване, месечно приключване и отчети за управлението на договорена дата.</p></div><svg><use href="#i-arrow"/></svg></a>
+      <a class="row" href="uslugi.html#danaci"><span class="row-no">02</span><div><h3 class="h3">Данъци и ДДС</h3><p>Декларации по ЗДДС, VIES и Интрастат, корпоративен данък и представителство пред НАП.</p></div><svg><use href="#i-arrow"/></svg></a>
+      <a class="row" href="uslugi.html#trz"><span class="row-no">03</span><div><h3 class="h3">Труд и работна заплата</h3><p>Трудови договори, ведомости, осигуровки и пълно администриране на персонала.</p></div><svg><use href="#i-arrow"/></svg></a>
+      <a class="row" href="uslugi.html#prikliuchvane"><span class="row-no">04</span><div><h3 class="h3">Годишно приключване</h3><p>Годишен финансов отчет, данъчна декларация и публикуване в Търговския регистър.</p></div><svg><use href="#i-arrow"/></svg></a>
+      <a class="row" href="uslugi.html#konsultacii"><span class="row-no">05</span><div><h3 class="h3">Данъчни консултации</h3><p>Писмени становища по конкретни сделки, данъчно планиране и съдействие при ревизии.</p></div><svg><use href="#i-arrow"/></svg></a>
+      <a class="row" href="uslugi.html#registracia"><span class="row-no">06</span><div><h3 class="h3">Регистрация и промени на дружества</h3><p>Учредяване, вписване на промени и първоначална организация на отчетността.</p></div><svg><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </section>
 
-<!-- ============ УСЛУГИ ============ -->
-<section class="section" id="uslugi">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Услуги</span>
-        <h2 class="h2">Цялата финансова отчетност на едно място.</h2>
+<!-- ============ КАНТОРАТА ============ -->
+<section class="section section-ink" id="kantorata">
+  <div class="wrap firm">
+    <figure class="firm-photo reveal">
+      <img src="assets/img/team-1.jpg" alt="Милена Георгиева, управляващ съдружник" loading="lazy">
+      <figcaption><b>Милена Георгиева</b>Управляващ съдружник</figcaption>
+    </figure>
+    <div class="reveal">
+      <span class="label"><i>II.</i> Кантората</span>
+      <p class="firm-quote">Работим по правила, които клиентът може да <em>провери</em>: писмен обхват, календар на сроковете и определен отговорен счетоводител за всеки ангажимент.</p>
+      <div class="tenets">
+        <div class="tenet"><i>i.</i><h3>Двоен контрол</h3><p>Всяка декларация се преглежда от ръководител на екип преди подаване.</p></div>
+        <div class="tenet"><i>ii.</i><h3>Договорени срокове</h3><p>Отчетите и ведомостите се предават на предварително определени дати.</p></div>
+        <div class="tenet"><i>iii.</i><h3>Поверителност</h3><p>Достъп до данните имат само специалистите по ангажимента.</p></div>
       </div>
-      <p class="lead">От текущото осчетоводяване до годишното приключване — работим по ясни срокове и с един отговорен екип, който познава дейността ви.</p>
+      <p class="firm-foot"><a class="arrow-link" href="ekip.html">Повече за кантората <svg><use href="#i-arrow"/></svg></a></p>
     </div>
+  </div>
+</section>
 
-    <div class="services reveal">
-      <a class="service" href="uslugi.html#schetovodstvo">
-        <span class="service-no">01</span>
-        <h3 class="h3">Счетоводно обслужване</h3>
-        <p>Текущо осчетоводяване, месечни отчети и контрол на разчетите с клиенти и доставчици.</p>
-        <span class="service-go"><svg><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="service" href="uslugi.html#danaci">
-        <span class="service-no">02</span>
-        <h3 class="h3">Данъци и ДДС</h3>
-        <p>Декларации по ЗДДС, VIES и Интрастат, корпоративен данък и представителство пред НАП.</p>
-        <span class="service-go"><svg><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="service" href="uslugi.html#trz">
-        <span class="service-no">03</span>
-        <h3 class="h3">Труд и работна заплата</h3>
-        <p>Трудови договори, ведомости, осигуровки, болнични и пълно администриране на персонала.</p>
-        <span class="service-go"><svg><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="service" href="uslugi.html#prikliuchvane">
-        <span class="service-no">04</span>
-        <h3 class="h3">Годишно приключване</h3>
-        <p>Годишен финансов отчет, данъчна декларация и публикуване в Търговския регистър.</p>
-        <span class="service-go"><svg><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="service" href="uslugi.html#konsultacii">
-        <span class="service-no">05</span>
-        <h3 class="h3">Данъчни консултации</h3>
-        <p>Писмени становища, данъчно планиране и съдействие при проверки и ревизии.</p>
-        <span class="service-go"><svg><use href="#i-arrow"/></svg></span>
-      </a>
-      <a class="service" href="uslugi.html#registracia">
-        <span class="service-no">06</span>
-        <h3 class="h3">Регистрация и промени на дружества</h3>
-        <p>Учредяване, вписване на промени, регистрация по ЗДДС и първоначална организация на отчетността.</p>
-        <span class="service-go"><svg><use href="#i-arrow"/></svg></span>
-      </a>
+<!-- ============ МЕСЕЦЪТ НА КЛИЕНТА ============ -->
+<section class="section" id="kalendar">
+  <div class="wrap">
+    <div class="top reveal">
+      <div>
+        <span class="label"><i>III.</i> Начин на работа</span>
+        <h2 class="h2">Месецът на клиента — <em>по дати</em>.</h2>
+      </div>
+      <p class="lead">Всеки клиент получава календар с числата, на които предава документи и получава резултат. Така отчетността не зависи от напомняния, а от установен ред.</p>
     </div>
-
-    <div class="services-foot reveal">
-      <p>Обхватът и цената се определят след запознаване с дейността на дружеството.</p>
-      <a class="link-arrow" href="#kontakti">Поискайте индивидуално предложение <svg><use href="#i-arrow"/></svg></a>
+    <div class="month reveal">
+      <div class="day"><div class="day-num">05<small>число</small></div><h3>Документи</h3><p>Предавате фактурите и банковите извлечения за изминалия месец.</p></div>
+      <div class="day"><div class="day-num">14<small>число</small></div><h3>ДДС</h3><p>Подаваме справка-декларацията и VIES и ви уведомяваме за дължимата сума.</p></div>
+      <div class="day"><div class="day-num">20<small>число</small></div><h3>Отчет</h3><p>Получавате месечната справка за приходи, разходи и разчети.</p></div>
+      <div class="day"><div class="day-num">25<small>число</small></div><h3>Заплати</h3><p>Изготвяме ведомостта и декларациите за осигуровките и данъка.</p></div>
     </div>
+    <p class="month-note reveal">Датите се съгласуват индивидуално според дейността и данъчните срокове на дружеството.</p>
   </div>
 </section>
 
 <!-- ============ СПЕЦИАЛИЗАЦИИ ============ -->
-<section class="section section-dark" id="specializacii">
+<section class="section section-stone" id="specializacii">
   <div class="wrap">
-    <div class="section-head reveal">
+    <div class="top reveal">
       <div>
-        <span class="eyebrow">Специализации</span>
-        <h2 class="h2">Отрасли, които познаваме в детайли.</h2>
+        <span class="label"><i>IV.</i> Специализации</span>
+        <h2 class="h2">Отрасли, които познаваме <em>в детайли</em>.</h2>
       </div>
-      <p class="lead">Всеки бранш има свои правила, срокове и рискове. Екипите ни са организирани по отрасли, за да получавате съвет от хора, които работят с вашата специфика всеки ден.</p>
+      <p class="lead">Счетоводните правила са едни, но приложението им във всеки бранш е различно. Екипите ни са организирани по отрасли.</p>
     </div>
 
     <div class="spec reveal">
       <div class="spec-tabs" role="tablist" aria-label="Отрасли">
-        <button class="spec-tab" role="tab" id="t-1" aria-controls="p-1" aria-selected="true"><svg><use href="#i-cart"/></svg>Електронна търговия</button>
-        <button class="spec-tab" role="tab" id="t-2" aria-controls="p-2" aria-selected="false" tabindex="-1"><svg><use href="#i-code"/></svg>ИТ и софтуерни компании</button>
-        <button class="spec-tab" role="tab" id="t-3" aria-controls="p-3" aria-selected="false" tabindex="-1"><svg><use href="#i-health"/></svg>Медицински практики</button>
-        <button class="spec-tab" role="tab" id="t-4" aria-controls="p-4" aria-selected="false" tabindex="-1"><svg><use href="#i-build"/></svg>Строителство и имоти</button>
-        <button class="spec-tab" role="tab" id="t-5" aria-controls="p-5" aria-selected="false" tabindex="-1"><svg><use href="#i-cup"/></svg>Ресторанти и хотели</button>
-        <button class="spec-tab" role="tab" id="t-6" aria-controls="p-6" aria-selected="false" tabindex="-1"><svg><use href="#i-truck"/></svg>Транспорт и логистика</button>
+        <button class="spec-tab" role="tab" id="t-1" aria-controls="p-1" aria-selected="true"><i>01</i>Електронна търговия</button>
+        <button class="spec-tab" role="tab" id="t-2" aria-controls="p-2" aria-selected="false" tabindex="-1"><i>02</i>ИТ и софтуерни компании</button>
+        <button class="spec-tab" role="tab" id="t-3" aria-controls="p-3" aria-selected="false" tabindex="-1"><i>03</i>Медицински практики</button>
+        <button class="spec-tab" role="tab" id="t-4" aria-controls="p-4" aria-selected="false" tabindex="-1"><i>04</i>Строителство и имоти</button>
+        <button class="spec-tab" role="tab" id="t-5" aria-controls="p-5" aria-selected="false" tabindex="-1"><i>05</i>Ресторанти и хотели</button>
+        <button class="spec-tab" role="tab" id="t-6" aria-controls="p-6" aria-selected="false" tabindex="-1"><i>06</i>Транспорт и логистика</button>
       </div>
-
       <div class="spec-panels">
-        <div class="spec-panel" role="tabpanel" id="p-1" aria-labelledby="t-1">
-          <span class="spec-count">01 / 06</span>
-          <h3 class="h3">Електронна търговия</h3>
-          <p>Онлайн магазини и търговци на платформи с продажби в България и Европейския съюз — с голям брой дребни сделки и няколко канала за плащане.</p>
-          <ul class="spec-points">
-            <li><svg><use href="#i-check-circle"/></svg>Режим OSS и дистанционни продажби в ЕС</li>
-            <li><svg><use href="#i-check-circle"/></svg>Наложен платеж, куриери и платежни оператори</li>
-            <li><svg><use href="#i-check-circle"/></svg>Връщания, рекламации и кредитни известия</li>
-            <li><svg><use href="#i-check-circle"/></svg>Складови наличности и себестойност</li>
-          </ul>
+        <div>
+          <div class="spec-panel" role="tabpanel" id="p-1" aria-labelledby="t-1">
+            <h3 class="h3">Електронна търговия</h3>
+            <p>Онлайн магазини и търговци на платформи с продажби в България и Европейския съюз.</p>
+            <ul class="ticks">
+              <li><svg><use href="#i-check"/></svg>Режим OSS и дистанционни продажби в ЕС</li>
+              <li><svg><use href="#i-check"/></svg>Наложен платеж, куриери и платежни оператори</li>
+              <li><svg><use href="#i-check"/></svg>Връщания, складови наличности и себестойност</li>
+            </ul>
+            <a class="arrow-link" href="specializacii.html#e-targovia">Подробно <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="spec-panel" role="tabpanel" id="p-2" aria-labelledby="t-2" hidden>
+            <h3 class="h3">ИТ и софтуерни компании</h3>
+            <p>Продуктови и аутсорсинг компании с клиенти извън страната и разнообразни форми на заетост.</p>
+            <ul class="ticks">
+              <li><svg><use href="#i-check"/></svg>ДДС при услуги за клиенти в ЕС и трети страни</li>
+              <li><svg><use href="#i-check"/></svg>Трудови, граждански и договори за управление</li>
+              <li><svg><use href="#i-check"/></svg>Управленски отчети за инвеститори</li>
+            </ul>
+            <a class="arrow-link" href="specializacii.html#it">Подробно <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="spec-panel" role="tabpanel" id="p-3" aria-labelledby="t-3" hidden>
+            <h3 class="h3">Медицински и дентални практики</h3>
+            <p>Индивидуални и групови практики, медицински центрове и лаборатории.</p>
+            <ul class="ticks">
+              <li><svg><use href="#i-check"/></svg>Освободени доставки и частичен данъчен кредит</li>
+              <li><svg><use href="#i-check"/></svg>Приходи по договори с НЗОК</li>
+              <li><svg><use href="#i-check"/></svg>Облагане на свободни професии</li>
+            </ul>
+            <a class="arrow-link" href="specializacii.html#medicina">Подробно <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="spec-panel" role="tabpanel" id="p-4" aria-labelledby="t-4" hidden>
+            <h3 class="h3">Строителство и недвижими имоти</h3>
+            <p>Строителни предприемачи, изпълнители и дружества, които управляват собствени имоти.</p>
+            <ul class="ticks">
+              <li><svg><use href="#i-check"/></svg>Отчитане по обекти и етапи на изпълнение</li>
+              <li><svg><use href="#i-check"/></svg>Незавършено строителство и себестойност</li>
+              <li><svg><use href="#i-check"/></svg>ДДС при сделки с имоти и право на строеж</li>
+            </ul>
+            <a class="arrow-link" href="specializacii.html#stroitelstvo">Подробно <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="spec-panel" role="tabpanel" id="p-5" aria-labelledby="t-5" hidden>
+            <h3 class="h3">Ресторанти и хотели</h3>
+            <p>Заведения и места за настаняване с ежедневни касови обороти и сезонен персонал.</p>
+            <ul class="ticks">
+              <li><svg><use href="#i-check"/></svg>Дневни отчети и фискални устройства</li>
+              <li><svg><use href="#i-check"/></svg>Калкулации и инвентаризации</li>
+              <li><svg><use href="#i-check"/></svg>Сезонна заетост и туристически данък</li>
+            </ul>
+            <a class="arrow-link" href="specializacii.html#horeca">Подробно <svg><use href="#i-arrow"/></svg></a>
+          </div>
+          <div class="spec-panel" role="tabpanel" id="p-6" aria-labelledby="t-6" hidden>
+            <h3 class="h3">Транспорт и логистика</h3>
+            <p>Превозвачи, спедитори и логистични дружества с международни курсове.</p>
+            <ul class="ticks">
+              <li><svg><use href="#i-check"/></svg>ДДС при международен транспорт</li>
+              <li><svg><use href="#i-check"/></svg>Командировки на водачи и дневни пари</li>
+              <li><svg><use href="#i-check"/></svg>Възстановяване на ДДС и акциз от чужбина</li>
+            </ul>
+            <a class="arrow-link" href="specializacii.html#transport">Подробно <svg><use href="#i-arrow"/></svg></a>
+          </div>
         </div>
-        <div class="spec-panel" role="tabpanel" id="p-2" aria-labelledby="t-2" hidden>
-          <span class="spec-count">02 / 06</span>
-          <h3 class="h3">ИТ и софтуерни компании</h3>
-          <p>Продуктови и аутсорсинг компании с клиенти извън страната, разпределени екипи и разнообразни форми на заетост.</p>
-          <ul class="spec-points">
-            <li><svg><use href="#i-check-circle"/></svg>ДДС при услуги за клиенти в ЕС и трети страни</li>
-            <li><svg><use href="#i-check-circle"/></svg>Трудови, граждански и договори за управление</li>
-            <li><svg><use href="#i-check-circle"/></svg>Отчитане на разработки и нематериални активи</li>
-            <li><svg><use href="#i-check-circle"/></svg>Управленски отчети за инвеститори</li>
-          </ul>
-        </div>
-        <div class="spec-panel" role="tabpanel" id="p-3" aria-labelledby="t-3" hidden>
-          <span class="spec-count">03 / 06</span>
-          <h3 class="h3">Медицински и дентални практики</h3>
-          <p>Индивидуални и групови практики, медицински центрове и лаборатории с приходи от пациенти и от здравната каса.</p>
-          <ul class="spec-points">
-            <li><svg><use href="#i-check-circle"/></svg>Освободени доставки и частичен данъчен кредит</li>
-            <li><svg><use href="#i-check-circle"/></svg>Отчитане на приходи по договори с НЗОК</li>
-            <li><svg><use href="#i-check-circle"/></svg>Облагане на свободни професии</li>
-            <li><svg><use href="#i-check-circle"/></svg>Медицинска апаратура и амортизации</li>
-          </ul>
-        </div>
-        <div class="spec-panel" role="tabpanel" id="p-4" aria-labelledby="t-4" hidden>
-          <span class="spec-count">04 / 06</span>
-          <h3 class="h3">Строителство и недвижими имоти</h3>
-          <p>Строителни предприемачи, изпълнители и дружества, които управляват и отдават под наем собствени имоти.</p>
-          <ul class="spec-points">
-            <li><svg><use href="#i-check-circle"/></svg>Отчитане по обекти и етапи на изпълнение</li>
-            <li><svg><use href="#i-check-circle"/></svg>Незавършено строителство и себестойност</li>
-            <li><svg><use href="#i-check-circle"/></svg>ДДС при сделки с имоти и право на строеж</li>
-            <li><svg><use href="#i-check-circle"/></svg>Подизпълнители, гаранции и задръжки</li>
-          </ul>
-        </div>
-        <div class="spec-panel" role="tabpanel" id="p-5" aria-labelledby="t-5" hidden>
-          <span class="spec-count">05 / 06</span>
-          <h3 class="h3">Ресторанти и хотели</h3>
-          <p>Заведения, хотели и места за настаняване с ежедневни касови обороти, сезонен персонал и склад с бързо движение.</p>
-          <ul class="spec-points">
-            <li><svg><use href="#i-check-circle"/></svg>Дневни отчети и фискални устройства</li>
-            <li><svg><use href="#i-check-circle"/></svg>Калкулации, рецептурници и инвентаризации</li>
-            <li><svg><use href="#i-check-circle"/></svg>Сезонна заетост и сумирано работно време</li>
-            <li><svg><use href="#i-check-circle"/></svg>Туристически данък и резервационни платформи</li>
-          </ul>
-        </div>
-        <div class="spec-panel" role="tabpanel" id="p-6" aria-labelledby="t-6" hidden>
-          <span class="spec-count">06 / 06</span>
-          <h3 class="h3">Транспорт и логистика</h3>
-          <p>Превозвачи, спедитори и логистични дружества с международни курсове и значителни разходи за гориво и поддръжка.</p>
-          <ul class="spec-points">
-            <li><svg><use href="#i-check-circle"/></svg>ДДС при международен транспорт</li>
-            <li><svg><use href="#i-check-circle"/></svg>Командировки на водачи и дневни пари</li>
-            <li><svg><use href="#i-check-circle"/></svg>Възстановяване на ДДС и акциз от чужбина</li>
-            <li><svg><use href="#i-check-circle"/></svg>Лизинг и отчитане на автопарка</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-    <div class="section-more reveal"><a class="btn btn-light" href="specializacii.html">Всички специализации <svg><use href="#i-arrow"/></svg></a></div>
-  </div>
-</section>
-
-<!-- ============ ПОДХОД ============ -->
-<section class="section section-cream" id="podhod">
-  <div class="wrap approach">
-    <div class="approach-visual reveal">
-      <img src="assets/img/documents.jpg" alt="Работа с финансови документи" loading="lazy">
-    </div>
-    <div class="reveal">
-      <span class="eyebrow">Как работим</span>
-      <h2 class="h2">Професионална строгост, <span class="mark">човешко</span> отношение.</h2>
-      <p class="lead">Счетоводството е отговорна дейност и я изпълняваме по ясни правила. Това не изключва достъпния език и личния контакт — напротив, те са част от добрата услуга.</p>
-      <div class="principles">
-        <div class="principle">
-          <span class="principle-ico"><svg><use href="#i-user"/></svg></span>
-          <div><h3>Един отговорен счетоводител</h3><p>Работите с конкретен специалист, който познава дружеството, и с ръководител, който проверява работата му.</p></div>
-        </div>
-        <div class="principle">
-          <span class="principle-ico"><svg><use href="#i-calendar"/></svg></span>
-          <div><h3>Срокове, които се спазват</h3><p>Календар на задълженията за всеки клиент и предварително напомняне за документи и плащания.</p></div>
-        </div>
-        <div class="principle">
-          <span class="principle-ico"><svg><use href="#i-chart"/></svg></span>
-          <div><h3>Отчети на разбираем език</h3><p>Месечна справка за приходи, разходи и задължения, която управителят може да прочете без преводач.</p></div>
-        </div>
+        <div class="spec-photo"><img src="assets/img/v3-office.jpg" alt="" loading="lazy"></div>
       </div>
     </div>
   </div>
@@ -299,81 +248,107 @@
 
 <!-- ============ ТЕХНОЛОГИИ ============ -->
 <section class="section" id="tehnologii">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Технологии</span>
-        <h2 class="h2">Дигитални процеси с грижа за сигурността.</h2>
-      </div>
-      <p class="lead">Използваме съвременни средства за обмен и обработка на документи, за да намалим ръчната работа и риска от грешки. Личният контакт със счетоводителя остава на първо място.</p>
+  <div class="wrap tech">
+    <div class="reveal">
+      <span class="label"><i>V.</i> Технологии</span>
+      <h2 class="h2">Съвременни средства в служба на <em>точността</em> и сигурността.</h2>
+      <p class="lead">Финансовата информация на всеки клиент се обменя и съхранява в защитена среда, с контролиран достъп. Личният контакт със счетоводителя остава на първо място.</p>
+      <ul class="caps">
+        <li><svg><use href="#i-scan"/></svg><b>Мобилно сканиране</b><span>Документите постъпват директно при вашия счетоводител.</span></li>
+        <li><svg><use href="#i-mail"/></svg><b>Приемане по имейл</b><span>Фактурите се завеждат и обработват по установен ред.</span></li>
+        <li><svg><use href="#i-portal"/></svg><b>Клиентски портал</b><span>Отчети и документи на едно място, с достъп по права.</span></li>
+        <li><svg><use href="#i-bank"/></svg><b>Връзка с банките</b><span>Движенията постъпват електронно и се съгласуват с отчетността.</span></li>
+        <li><svg><use href="#i-shield"/></svg><b>Сигурност на данните</b><span>Криптирана връзка и проследимост на всяко действие.</span></li>
+      </ul>
     </div>
-    <div class="tech-grid reveal">
-      <div class="tech-card"><svg><use href="#i-scan"/></svg><h3>Мобилно сканиране</h3><p>Документите се заснемат с телефона и постъпват директно при вашия счетоводител.</p></div>
-      <div class="tech-card"><svg><use href="#i-mail"/></svg><h3>Приемане по имейл</h3><p>Фактурите, изпратени на специален адрес, се завеждат и обработват по установен ред.</p></div>
-      <div class="tech-card"><svg><use href="#i-portal"/></svg><h3>Клиентски портал</h3><p>Отчети, документи и кореспонденция на едно защитено място с достъп по права.</p></div>
-      <div class="tech-card"><svg><use href="#i-chart"/></svg><h3>Задължения и вземания</h3><p>Актуална информация за разчетите с клиенти и доставчици, достъпна денонощно.</p></div>
-      <div class="tech-card"><svg><use href="#i-bank"/></svg><h3>Връзка с банките</h3><p>Банковите движения постъпват по електронен път и се съгласуват с отчетността.</p></div>
-      <div class="tech-card is-accent"><svg><use href="#i-shield"/></svg><h3>Сигурност и поверителност</h3><p>Криптирана връзка, контрол на достъпа и архив на всички документи съгласно изискванията за защита на данните.</p></div>
+    <div class="kpis reveal">
+      <div class="kpi"><b>24/7</b><span>достъп до задължения, вземания и отчети</span></div>
+      <div class="kpi"><b>4<small>канала</small></b><span>за подаване на документи: телефон, имейл, портал и банка</span></div>
+      <div class="kpi"><b>100%</b><span>електронен архив на документите</span></div>
+      <div class="kpi is-wine"><b>2<small>нива</small></b><span>на проверка преди всяко подаване към институциите</span></div>
     </div>
   </div>
 </section>
 
 <!-- ============ ЕКИП ============ -->
-<section class="section section-cream" id="ekip">
+<section class="section section-stone" id="ekip">
   <div class="wrap">
-    <div class="section-head reveal">
+    <div class="top reveal">
       <div>
-        <span class="eyebrow">Екип</span>
-        <h2 class="h2">Хората зад вашата отчетност.</h2>
+        <span class="label"><i>VI.</i> Екип</span>
+        <h2 class="h2">Хората, които отговарят за <em>вашата</em> отчетност.</h2>
       </div>
-      <p class="lead">Дипломирани експерт-счетоводители, данъчни консултанти и специалисти по труд и работна заплата с дългогодишна практика.</p>
+      <div>
+        <p class="lead">Съдружниците и ръководителите на екипи работят пряко с клиентите. Имената зад подписа са същите, с които разговаряте.</p>
+        <p style="margin-top:22px"><a class="arrow-link" href="ekip.html">Целият екип <svg><use href="#i-arrow"/></svg></a></p>
+      </div>
     </div>
-    <div class="team reveal">
-      <article class="member">
-        <div class="member-photo"><img src="assets/img/team-1.jpg" alt="Милена Георгиева" loading="lazy"></div>
-        <h3 class="member-name">Милена Георгиева</h3>
-        <div class="member-role">Управляващ съдружник</div>
-        <p>Дипломиран експерт-счетоводител. Ръководи годишното приключване и одиторските ангажименти.</p>
+    <div class="partners reveal">
+      <article class="partner">
+        <div class="partner-photo"><img src="assets/img/team-1.jpg" alt="Милена Георгиева" loading="lazy"></div>
+        <div><span class="partner-role">Управляващ съдружник</span><h3>Милена Георгиева</h3><p>Дипломиран експерт-счетоводител. Отговаря за годишното приключване и за качеството на всеки ангажимент.</p></div>
       </article>
-      <article class="member">
-        <div class="member-photo"><img src="assets/img/team-2.jpg" alt="Ивайло Костов" loading="lazy"></div>
-        <h3 class="member-name">Ивайло Костов</h3>
-        <div class="member-role">Данъчен консултант</div>
-        <p>Отговаря за данъчните становища, ДДС казусите и представителството пред НАП.</p>
+      <article class="partner">
+        <div class="partner-photo"><img src="assets/img/team-2.jpg" alt="Ивайло Костов" loading="lazy"></div>
+        <div><span class="partner-role">Съдружник · Данъчна практика</span><h3>Ивайло Костов</h3><p>Отговаря за данъчните становища, ДДС казусите и представителството пред НАП.</p></div>
       </article>
-      <article class="member">
-        <div class="member-photo"><img src="assets/img/team-3.jpg" alt="Радостина Панайотова" loading="lazy"></div>
-        <h3 class="member-name">Радостина Панайотова</h3>
-        <div class="member-role">Труд и работна заплата</div>
-        <p>Ръководи екипа по заплати, осигуряване и администриране на персонала.</p>
+      <article class="partner">
+        <div class="partner-photo"><img src="assets/img/team-3.jpg" alt="Радостина Панайотова" loading="lazy"></div>
+        <div><span class="partner-role">Ръководител · Труд и заплати</span><h3>Радостина Панайотова</h3><p>Ръководи екипа по заплати, осигуряване и администриране на персонала.</p></div>
       </article>
-      <article class="member">
-        <div class="member-photo"><img src="assets/img/team-4.jpg" alt="Стефан Димов" loading="lazy"></div>
-        <h3 class="member-name">Стефан Димов</h3>
-        <div class="member-role">Старши счетоводител</div>
-        <p>Води клиентите от електронната търговия и ИТ сектора, включително режим OSS.</p>
+      <article class="partner">
+        <div class="partner-photo"><img src="assets/img/team-4.jpg" alt="Стефан Димов" loading="lazy"></div>
+        <div><span class="partner-role">Старши счетоводител</span><h3>Стефан Димов</h3><p>Води клиентите от електронната търговия и ИТ сектора, включително режим OSS.</p></div>
       </article>
     </div>
-    <div class="section-more reveal"><a class="btn btn-line" href="ekip.html">Запознайте се с целия екип <svg><use href="#i-arrow"/></svg></a></div>
+  </div>
+</section>
+
+<!-- ============ ВЪПРОСИ ============ -->
+<section class="section" id="vaprosi">
+  <div class="wrap duo">
+    <div class="reveal">
+      <span class="label"><i>VII.</i> Въпроси</span>
+      <h2 class="h2">Преди да се свържете с нас.</h2>
+      <p class="lead">Отговори на въпросите, които най-често получаваме при първа среща.</p>
+    </div>
+    <div class="faq reveal">
+      <details name="faq" open>
+        <summary>Как се определя възнаграждението?</summary>
+        <p>Според обема на документите, броя на служителите, регистрацията по ЗДДС и спецификата на дейността. След първата среща получавате писмено предложение с фиксирана месечна сума.</p>
+      </details>
+      <details name="faq">
+        <summary>Как се извършва смяната на счетоводна кантора?</summary>
+        <p>Поемаме комуникацията с предходния счетоводител и приемаме архива с приемо-предавателен протокол, без да се засягат текущите данъчни срокове.</p>
+      </details>
+      <details name="faq">
+        <summary>Кой ще отговаря за моето дружество?</summary>
+        <p>Отговорен счетоводител, който познава дейността, и ръководител на екип, който проверява работата и го замества при отсъствие.</p>
+      </details>
+      <details name="faq">
+        <summary>Работите ли с клиенти извън София и Пловдив?</summary>
+        <p>Да. Документите се обменят по електронен път, а срещите се провеждат чрез видеовръзка или на място при клиента.</p>
+      </details>
+    </div>
   </div>
 </section>
 
 <!-- ============ КОНТАКТ ============ -->
-<section class="section" id="kontakti">
+<section class="section section-stone" id="kontakti">
   <div class="wrap">
-    <div class="section-head reveal">
+    <div class="top reveal">
       <div>
-        <span class="eyebrow">Контакти</span>
-        <h2 class="h2">Свържете се с нас.</h2>
+        <span class="label"><i>VIII.</i> Контакти</span>
+        <h2 class="h2">Нека обсъдим отчетността на <em>вашето</em> дружество.</h2>
       </div>
-      <p class="lead">Опишете накратко дейността на дружеството и от какво съдействие имате нужда. Ще се свържем с вас, за да уточним подробностите и да изготвим предложение.</p>
+      <p class="lead">Опишете накратко дейността и от какво съдействие имате нужда. Първата среща завършва с писмено предложение за обхват и срокове.</p>
     </div>
 
-    <div class="contact">
-      <form class="form reveal" data-contact-form data-to="office@kliring.bg">
+    <div class="contact reveal">
+      <form class="form" data-contact-form data-to="office@kliring.bg">
         <div class="form-grid">
           <div class="field"><label for="f-name">Име и фамилия</label><input id="f-name" name="name" type="text" autocomplete="name" required></div>
-          <div class="field"><label for="f-company">Фирма</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
+          <div class="field"><label for="f-company">Дружество</label><input id="f-company" name="company" type="text" autocomplete="organization"></div>
           <div class="field"><label for="f-email">Имейл</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
           <div class="field"><label for="f-phone">Телефон</label><input id="f-phone" name="phone" type="tel" autocomplete="tel"></div>
           <div class="field full"><label for="f-service">Услуга</label>
@@ -387,16 +362,16 @@
               <option>Друго</option>
             </select>
           </div>
-          <div class="field full"><label for="f-message">Съобщение</label><textarea id="f-message" name="message" placeholder="Дейност, брой документи на месец, брой служители…" required></textarea></div>
+          <div class="field full"><label for="f-message">Съобщение</label><textarea id="f-message" name="message" required></textarea></div>
           <label class="consent"><input type="checkbox" required><span>Съгласен съм предоставените данни да бъдат използвани за отговор на запитването ми.</span></label>
         </div>
         <div class="form-foot">
-          <button class="btn btn-primary" type="submit">Изпратете запитване <svg><use href="#i-arrow"/></svg></button>
+          <button class="btn btn-wine" type="submit">Изпратете запитване <svg><use href="#i-arrow"/></svg></button>
           <span class="form-note">Отговаряме в рамките на работния ден.</span>
         </div>
       </form>
 
-      <div class="offices reveal">
+      <div class="offices">
         <div class="office">
           <span class="office-tag">Централен офис</span>
           <h3>София</h3>
@@ -407,7 +382,7 @@
             <li><svg><use href="#i-clock"/></svg>Понеделник – петък, 9:00 – 18:00</li>
           </ul>
         </div>
-        <div class="office is-light">
+        <div class="office">
           <span class="office-tag">Офис</span>
           <h3>Пловдив</h3>
           <ul>
@@ -426,22 +401,16 @@
 
 <footer class="footer">
   <div class="wrap">
-    <div class="footer-grid">
+    <div class="footer-main">
       <div>
-        <a class="logo" href="index.html">
-          <svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="17" fill="#17525a"/><path d="M13 10.500v15" fill="none" stroke="#ffffff" stroke-width="3.200" stroke-linecap="round"/><path d="M23.500 10.500L15.500 18l8 7.500" fill="none" stroke="#dd6145" stroke-width="3.200" stroke-linecap="round" stroke-linejoin="round"/></svg>
-          <span>Клиринг<small>Счетоводна кантора</small></span>
-        </a>
-        <p class="footer-about">Счетоводно обслужване, данъци и работна заплата за дружества, които държат на точната отчетност.</p>
-      </div>
-      <div>
-        <h4>Кантората</h4>
-        <ul>
-          <li><a href="uslugi.html">Услуги</a></li>
-          <li><a href="specializacii.html">Специализации</a></li>
-          <li><a href="ekip.html">Екип</a></li>
-          <li><a href="kontakti.html">Контакти</a></li>
-        </ul>
+        <a class="brand" href="index.html" aria-label="Клиринг — начало">
+      <span class="brand-mark">К</span>
+      <span>
+        <span class="brand-name">КЛИРИНГ</span>
+        <span class="brand-sub">Счетоводна и данъчна кантора</span>
+      </span>
+    </a>
+        <p class="footer-about">Счетоводна и данъчна кантора за дружества, които държат на точната отчетност и спазените срокове.</p>
       </div>
       <div>
         <h4>Услуги</h4>
@@ -450,13 +419,22 @@
           <li><a href="uslugi.html#danaci">Данъци и ДДС</a></li>
           <li><a href="uslugi.html#trz">Труд и работна заплата</a></li>
           <li><a href="uslugi.html#prikliuchvane">Годишно приключване</a></li>
+          <li><a href="uslugi.html#konsultacii">Данъчни консултации</a></li>
         </ul>
       </div>
       <div>
-        <h4>Контакти</h4>
+        <h4>Кантората</h4>
         <ul>
-          <li>бул. „Витоша“ 89, ет. 4, София</li>
-          <li>ул. „Иван Вазов“ 24, ет. 2, Пловдив</li>
+          <li><a href="specializacii.html">Специализации</a></li>
+          <li><a href="ekip.html">Екип</a></li>
+          <li><a href="kontakti.html">Контакти</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Офиси</h4>
+        <ul>
+          <li>бул. „Витоша“ 89, ет. 4, 1463 София</li>
+          <li>ул. „Иван Вазов“ 24, ет. 2, 4000 Пловдив</li>
           <li><a href="tel:+35924001234">+359 2 400 12 34</a></li>
           <li><a href="mailto:office@kliring.bg">office@kliring.bg</a></li>
         </ul>
