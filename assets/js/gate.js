@@ -4,6 +4,7 @@
    не е истинска сигурност — кодът се вижда в изходния код.
    ========================================================= */
 (function () {
+  var BASE = (document.currentScript && document.currentScript.src || "assets/js/gate.js").replace(/js\/gate\.js.*$/, "");
   var PIN = "0910";
   var KEY = "kliring-unlocked";
   var unlocked = false;
@@ -34,7 +35,19 @@
     ".gate.err .gate-pins{animation:gshake .4s}" +
     "@keyframes gshake{25%{transform:translateX(-10px)}75%{transform:translateX(10px)}}" +
     ".gate-msg{min-height:22px;margin-top:14px;font-size:.88rem;font-weight:600;color:#c0392b}" +
-    ".gate.ok .gate-pins input{border-color:#8e0f0f;background:#f4f2ed}";
+    ".gate.ok .gate-pins input{border-color:#8e0f0f;background:#f4f2ed}" +
+    ".gate-box.gate-choose{width:min(520px,100%);animation:gin .5s cubic-bezier(.2,.8,.2,1) both}" +
+    ".gate-vers{display:grid;grid-template-columns:1fr 1fr;gap:12px;text-align:left}" +
+    ".gate-vers a{position:relative;display:grid;gap:4px;padding:20px 18px 22px;border:1.5px solid #d8d4ca;color:#15171a;text-decoration:none;transition:border-color .25s,background .25s,transform .25s,color .25s}" +
+    ".gate-vers a:last-child{border-radius:16px}" +
+    ".gate-vers b{font:600 1.25rem Spectral,Georgia,serif}" +
+    ".gate-vers a:last-child b{font-family:Montserrat,Manrope,system-ui,sans-serif;font-size:1.1rem;letter-spacing:-.03em}" +
+    ".gate-vers span{font-size:.85rem;color:#50545b;line-height:1.4}" +
+    ".gate-vers i{font-style:normal;margin-top:10px;color:#8e0f0f;font-weight:700;transition:transform .25s}" +
+    ".gate-vers a:hover,.gate-vers a:focus-visible{border-color:#8e0f0f;background:#8e0f0f;color:#fff;transform:translateY(-3px);outline:none}" +
+    ".gate-vers a:hover span,.gate-vers a:focus-visible span,.gate-vers a:hover i,.gate-vers a:focus-visible i{color:#fff}" +
+    ".gate-vers a:hover i{transform:translateX(5px)}" +
+    "@media(max-width:460px){.gate-vers{grid-template-columns:1fr}}";
   document.head.appendChild(st);
 
   function build() {
@@ -45,7 +58,7 @@
     g.setAttribute("aria-labelledby", "gate-title");
     g.innerHTML =
       '<form class="gate-box" autocomplete="off">' +
-      '<img class="gate-logo" src="assets/img/logo-mark.png" alt="">' +
+      '<img class="gate-logo" src="' + BASE + 'img/logo-mark.png" alt="">' +
       "<small>Преглед · достъп с код</small>" +
       '<h1 id="gate-title">Клиринг</h1>' +
       "<p>Сайтът е в процес на разработка.<br>Въведете код за достъп.</p>" +
@@ -62,17 +75,29 @@
     var msg = g.querySelector(".gate-msg");
     ins[0].focus();
 
+    function choose() {
+      var HOME = BASE.replace(/assets\/$/, "");
+      var box = g.querySelector(".gate-box");
+      box.classList.add("gate-choose");
+      box.innerHTML =
+        '<img class="gate-logo" src="' + BASE + 'img/logo-mark.png" alt="">' +
+        "<small>Преглед · две версии</small>" +
+        '<h1 id="gate-title">Изберете версия</h1>' +
+        "<p>Съдържанието е едно и също, различна е визията.</p>" +
+        '<div class="gate-vers">' +
+        '<a href="' + HOME + 'index.html"><b>Версия 1</b><span>Строг корпоративен стил</span><i>→</i></a>' +
+        '<a href="' + HOME + 'v2/index.html"><b>Версия 2</b><span>Модерен, заоблен стил</span><i>→</i></a>' +
+        "</div>";
+      box.querySelector("a").focus();
+    }
+
     function check() {
       var v = ins.map(function (i) { return i.value; }).join("");
       if (v.length < 4) return;
       if (v === PIN) {
         g.classList.add("ok");
         try { sessionStorage.setItem(KEY, "1"); } catch (e) {}
-        setTimeout(function () {
-          root.classList.remove("locked");
-          g.classList.add("out");
-          setTimeout(function () { g.remove(); }, 700);
-        }, 250);
+        setTimeout(choose, 300);
       } else {
         g.classList.remove("err"); void g.offsetWidth; g.classList.add("err");
         msg.textContent = "Грешен код. Опитайте отново.";
